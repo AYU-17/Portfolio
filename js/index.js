@@ -2,15 +2,15 @@ function toggleMenu() {
   document.querySelector(".nav-links").classList.toggle("active");
 }
 
-fetch("footer.html").then(res=>res.text()).then(data=>{
+fetch("/components/footer.html").then(res=>res.text()).then(data=>{
             document.getElementById("footer").innerHTML = data
         })
 
-fetch("hero.html").then(res=>res.text()).then(data=>{
+fetch("/components/hero.html").then(res=>res.text()).then(data=>{
             document.getElementById("hero").innerHTML = data
         })
 
-fetch("header.html").then(res=>res.text()).then(data=>{
+fetch("/components/header.html").then(res=>res.text()).then(data=>{
             document.getElementById("header").innerHTML = data
         })
 
